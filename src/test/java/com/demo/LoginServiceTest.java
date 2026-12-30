@@ -25,6 +25,7 @@ public class LoginServiceTest {
     @Test
     void testWrongPassword() {
         assertNull(service.login("admin", "wrongpass"), "密码错误应返回 null");
+        assertNull(new LoginService().login("admin", "Password123"), "错误密码应返回null");
     }
 
     /** AC-3：用户名或密码为空（null 或 ""），返回 null；覆盖 6 种空值组合。 */
